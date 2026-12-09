@@ -1,7 +1,7 @@
 msgid ""
 msgstr "Project-Id-Version: Game v4.35.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-24\n"
+"POT-Creation-Date: 2026-12-09\n"
 "Last-Translator: \n"
 "Language-Team: none\n"
 "Language: en\n"
@@ -18,12 +18,12 @@ msgstr ""
 msgid "An equality"
 msgstr ""
 
-#: Game/Levels/Basics.lean:9
-msgid "An optional world conclusion"
-msgstr ""
-
 #: Game/Doc/Tactics.lean:15
 msgid "Assume the premise of an induction."
+msgstr ""
+
+#: Game/Levels/Basics.lean:6
+msgid "Basics of group theory"
 msgstr ""
 
 #: Game/Doc/Tactics.lean:9
@@ -35,88 +35,164 @@ msgstr ""
 msgid "Commutativity on §0"
 msgstr ""
 
-#: Game/Levels/Basics/L02_HypothesisNames.lean:15
-#: Game/Levels/Basics/L03_NonProp.lean:17
-msgid "Done!"
+#: Game/Levels/Basics/L01_Reflexivity.lean:6
+msgid "Definition of a group"
 msgstr ""
 
-#: Game.lean:24
+#: Game.lean:3
+#: Game.lean:20
 msgid "Group Theory Game"
 msgstr ""
 
-#: Game/Levels/Basics/L01_HelloWorld.lean:6
-msgid "Hello Level"
+#. §0: `a`
+#. §1: `b`
+#. §2: `G`
+#. §3: `a`
+#. §4: `b`
+#. §5: `a * b`
+#. §6: `mul a b`
+#. §7: `G`
+#: Game/Levels/Basics/L02_Associativity.lean:62
+msgid "If §0 and §1 are elements of the set §2,\n"
+"then the multiplication of §3 with §4 is denoted by §5\n"
+"or §6,\n"
+"and is also an element of §7."
 msgstr ""
 
-#: Game/Levels/Basics.lean:6
-msgid "Hello World"
+#. §0: `G`
+#. §1: `a`
+#. §2: `b`
+#. §3: `G`
+#. §4: `a`
+#. §5: `b`
+#. §6: `a * b`
+#. §7: `mul a b`
+#. §8: `G`
+#. §9: `mul_assoc`
+#. §10: `a`
+#. §11: `b`
+#. §12: `c`
+#. §13: `G`
+#. §14: `(a * b) * c = a * (b * c)`
+#. §15: ```
+#.   mul_assoc : ∀ (a b c : G), (a * b) * c = a * (b * c)
+#. ```
+#. §16: `a`
+#. §17: `b`
+#. §18: `c`
+#. §19: `d`
+#. §20: `G`
+#. §21: `a * (b * c) = d`
+#. §22: `h`
+#. §23: `(a * b) * c = d`
+#. §24: `rw [mul_assoc]`
+#. §25: `rw [mul_assoc]`
+#. §26: `(a * b) * c = d`
+#. §27: `a * (b * c) = d`
+#. §28: `h`
+#: Game/Levels/Basics/L02_Associativity.lean:8
+msgid "In set theory a group is a set §0 with several things in it,\n"
+"including a multiplication operation, an identity element,\n"
+"and an inverse.\n"
+"For now,\n"
+"let us just look at how multiplication works.\n"
+"\n"
+"If §1 and §2 are elements of the set §3,\n"
+"then the multiplication of §4 with §5 is denoted by §6\n"
+"or §7,\n"
+"and is also an element of §8.\n"
+"\n"
+"Multiplication in a group satisfies an associativity axiom,\n"
+"which is called §9 in Lean.\n"
+"It says that for all §10, §11 and §12 in §13,\n"
+"§14.\n"
+"\n"
+"§15\n"
+"\n"
+"To test this out,\n"
+"let's assume that we have elements §16, §17, §18 and §19 of\n"
+"a group §20.\n"
+"Let's also assume we have a proof that §21.\n"
+"Let's call that proof §22.\n"
+"You can see all this information under 'Objects:'\n"
+"and 'Assumptions'.\n"
+"\n"
+"Our goal is to show that §23\n"
+"(this is displayed to the right of your assumptions).\n"
+"Try typing §24,\n"
+"and then hit 'Execute'.\n"
+"If you look closely at the goal,\n"
+"you should see that the tactic §25\n"
+"changed the goal from §26 to §27.\n"
+"You can now rewrite using the assumption §28\n"
+"to finish the proof."
 msgstr ""
 
-#: Game/Levels/Basics/L01_HelloWorld.lean:23
-msgid "Hidden Hint 1"
+#. §0: `x`
+#. §1: `G`
+#. §2: `rfl`
+#: Game/Levels/Basics/L01_Reflexivity.lean:8
+msgid "In this game we will learn how to write proofs about groups\n"
+"using the proof assistant Lean.\n"
+"To get started,\n"
+"let's do the most simple kind of proof -\n"
+"proving that an element §0 of a set §1 is equal to itself.\n"
+"\n"
+"Try typing §2 (short for reflexivity of equality)\n"
+"where it says 'Enter a tactic', and then hit 'Execute'."
 msgstr ""
 
-#: Game/Levels/Basics/L01_HelloWorld.lean:24
-msgid "Hidden Hint 2"
-msgstr ""
-
-#: Game/Levels/Basics/L02_HypothesisNames.lean:6
-msgid "Hypothesis Names"
+#: Game/Levels/Basics.lean:11
+msgid "In this world, we will learn the definition of a group\n"
+"and prove some of the basic properties about groups."
 msgstr ""
 
 #: Game/Doc/Tactics.lean:12
 msgid "Introduce an auxilary result."
 msgstr ""
 
-#. §0: `«{h}»`
-#: Game/Levels/Basics/L01_HelloWorld.lean:19
-msgid "Maybe you should use §0 now."
+#: Game/Levels/Basics/L01_Reflexivity.lean:24
+#: Game/Levels/Basics/L02_Associativity.lean:88
+msgid "Level completed!"
 msgstr ""
 
-#: Game/Levels/Basics/L03_NonProp.lean:6
-msgid "Non-Prop-Valued"
+#. §0: `mul_assoc`
+#. §1: `a`
+#. §2: `b`
+#. §3: `c`
+#. §4: `G`
+#. §5: `(a * b) * c = a * (b * c)`
+#. §6: ```
+#.   mul_assoc : ∀ (a b c : G), (a * b) * c = a * (b * c)
+#. ```
+#: Game/Levels/Basics/L02_Associativity.lean:70
+msgid "Multiplication in a group satisfies an associativity axiom,\n"
+"which is called §0 in Lean.\n"
+"It says that for all §1, §2 and §3 in §4,\n"
+"§5.\n"
+"\n"
+"§6"
 msgstr ""
 
 #: Game/Doc/Theorems.lean:6
 msgid "Proven in level 1"
 msgstr ""
 
-#: Game.lean:3
-msgid "The Group Theory Game"
+#: Game/Levels/Basics/L02_Associativity.lean:6
+msgid "The identity element"
 msgstr ""
 
 #: Game/Doc/Tactics.lean:3
 msgid "The way to proof reflexivity."
 msgstr ""
 
-#: Game.lean:16
-msgid "This game is follows parts of the notes in ?\n"
-"This is a (Lean Game Server project)[https://github.com/hhu-adam/GameSkeleton].\n"
-"Many thanks to them for making this possible!"
-msgstr ""
-
-#: Game/Levels/Basics.lean:11
-msgid "This introduction is shown before one enters level 1 of the hello world. Use markdown."
-msgstr ""
-
-#: Game/Levels/Basics/L02_HypothesisNames.lean:8
-#: Game/Levels/Basics/L03_NonProp.lean:8
-msgid "This is a test level."
-msgstr ""
-
-#: Game/Levels/Basics/L01_HelloWorld.lean:27
-msgid "This last message appears if the level is solved."
-msgstr ""
-
-#. §0: $\\textbf{LaTeX}$
-#: Game/Levels/Basics/L01_HelloWorld.lean:8
-msgid "This text is shown as first message when the level is played.\n"
-"You can insert hints in the proof below. They will appear in this side panel\n"
-"depending on the proof a user provides. There can be §0"
-msgstr ""
-
 #: Game/Doc/Tactics.lean:6
 msgid "To change the goal using equalities."
+msgstr ""
+
+#. §0: `rw [h]`
+#: Game/Levels/Basics/L02_Associativity.lean:85
+msgid "Try writing §0 now."
 msgstr ""
 
 #: Game/Doc/Tactics.lean:18
@@ -126,29 +202,12 @@ msgstr ""
 #: Game.lean:4
 msgid "Welcome!\n"
 "This game is a companion to Linear Algebra and Group Theory (MATH40003)\n"
-"for first year Mathematics undergraduates at Imperial."
+"for first year mathematics undergraduates at Imperial College London.\n"
+"\n"
+"This is a (Lean Game Server project)[https://github.com/hhu-adam/GameSkeleton].\n"
+"Many thanks to them for making this possible!"
 msgstr ""
 
-#: Game.lean:11
+#: Game.lean:14
 msgid "Well done!"
-msgstr ""
-
-#. §0: `«{h}»`
-#. §1: `«{g}»`
-#: Game/Levels/Basics/L01_HelloWorld.lean:15
-msgid "You can either start using §0 or §1."
-msgstr ""
-
-#. §0: `«{g}»`
-#: Game/Levels/Basics/L01_HelloWorld.lean:22
-#: Game/Levels/Basics/L02_HypothesisNames.lean:12
-msgid "You should use §0 now."
-msgstr ""
-
-#: Game/Levels/Basics/L03_NonProp.lean:12
-msgid "intro first!"
-msgstr ""
-
-#: Game/Levels/Basics/L03_NonProp.lean:14
-msgid "now apply!"
 msgstr ""

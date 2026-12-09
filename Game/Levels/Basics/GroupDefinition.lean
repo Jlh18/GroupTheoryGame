@@ -18,17 +18,37 @@ and returns an element `mul a b`,
 and an inverse function `inv`
 which takes an element of the group `a`
 and returns an element `inv a`.
+
+These functions satisfy five equations.
+The first equation, `mul_assoc`, says that
+multiplication is associative,
+i.e. for all `g`, `h` and `k` in `G`,
+the `g * (h * k)`
+`mul_one`
+
+```
+class MyGroup (G : Type) where
+  one : G
+  mul (a b : G) : G
+  inv (a : G) : G
+  mul_assoc : ∀ (g h k : G), mul g (mul h k) = mul (mul g h) k
+  mul_one : ∀ g, mul g one = g
+  one_mul : ∀ g, mul one g = g
+  mul_inv : ∀ g, mul g (inv g) = one
+  inv_mul : ∀ g, mul (inv g) g = one
+```
 "
 
 class MyGroup (G : Type) where
   one : G
   mul (a b : G) : G
   inv (a : G) : G
-  mul_assoc : ∀ g h k, mul g (mul h k) = mul (mul g h) k
-  mul_one : ∀ g, mul g one = g
-  one_mul : ∀ g, mul one g = g
-  mul_inv : ∀ g, mul g (inv g) = one
-  inv_mul : ∀ g, mul (inv g) g = one
+  mul_assoc : ∀ (g h k : G), mul g (mul h k) = mul (mul g h) k
+  mul_one : ∀ (g : G), mul g one = g
+  one_mul : ∀ (g : G), mul one g = g
+  mul_inv : ∀ (g : G), mul g (inv g) = one
+  inv_mul : ∀ (g : G), mul (inv g) g = one
+
 
 variable (x y : Nat)
 

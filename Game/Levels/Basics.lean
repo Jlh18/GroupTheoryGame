@@ -1,13 +1,14 @@
-import Game.Levels.Basics.L01_Hello
-import Game.Levels.Basics.L02_HypothesisNames
-import Game.Levels.Basics.L03_NonProp
+import Game.Levels.Basics.L01_Reflexivity
+import Game.Levels.Basics.L02_Associativity
+-- import Game.Levels.Basics.L03_
 
 World "Basics"
-Title "Hello World"
+Title "Basics of group theory"
 Image "images/sample-bg.png"
 
-Conclusion "An optional world conclusion"
+-- Conclusion ""
 
 Introduction "
-This introduction is shown before one enters level 1 of the hello world. Use markdown.
+In this world, we will learn the definition of a group
+and prove some of the basic properties about groups.
 "
