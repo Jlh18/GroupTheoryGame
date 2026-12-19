@@ -10,7 +10,7 @@ In set theory a group is a set `G` with several things in it,
 including a multiplication operation, an identity element,
 and an inverse.
 For now,
-let us just look at how multiplication works.
+let's just look at how multiplication works.
 
 If `a` and `b` are elements of the set `G`,
 then the multiplication of `a` with `b` is denoted by `a * b`
@@ -31,7 +31,7 @@ let's assume that we have elements `a`, `b`, `c` and `d` of
 a group `G`.
 Let's also assume we have a proof that `a * (b * c) = d`.
 Let's call that proof `h`.
-You can see all this information under 'Objects:'
+You can see all this information under 'Objects'
 and 'Assumptions'.
 
 Our goal is to show that `(a * b) * c = d`
@@ -45,7 +45,7 @@ You can now rewrite using the assumption `h`
 to finish the proof.
 "
 
-class MyGroup (G : Type) where
+class Group (G : Type) where
   one : G
   mul (a b : G) : G
   inv (a : G) : G
@@ -55,7 +55,7 @@ class MyGroup (G : Type) where
   mul_inv : ∀ (a : G), mul a (inv a) = one
   inv_mul : ∀ (a : G), mul (inv a) a = one
 
-open MyGroup
+open Group
 
 infix:90 " * " => mul
 
@@ -65,7 +65,7 @@ then the multiplication of `a` with `b` is denoted by `a * b`
 or `mul a b`,
 and is also an element of `G`.
 -/
-DefinitionDoc MyGroup.mul as "*"
+DefinitionDoc Group.mul as "*"
 
 /--
 Multiplication in a group satisfies an associativity axiom,
@@ -77,9 +77,9 @@ It says that for all `a`, `b` and `c` in `G`,
   mul_assoc : ∀ (a b c : G), (a * b) * c = a * (b * c)
 ```
 -/
-TheoremDoc MyGroup.mul_assoc as "mul_assoc"
+TheoremDoc Group.mul_assoc as "mul_assoc"
 
-Statement (G : Type) [MyGroup G] (a b c d : G)
+Statement (G : Type) [hGroup : Group G] (a b c d : G)
     (h : a * (b * c) = d) : (a * b) * c = d := by
   rw [mul_assoc]
   Hint "Try writing `rw [h]` now."
@@ -87,6 +87,6 @@ Statement (G : Type) [MyGroup G] (a b c d : G)
 
 Conclusion "Level completed!"
 
-NewDefinition Add MyGroup.mul
+NewDefinition Group.mul
 NewTactic rw
-NewTheorem MyGroup.mul_assoc
+NewTheorem Group.mul_assoc

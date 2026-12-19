@@ -7,7 +7,7 @@ Welcome!
 This game is a companion to Linear Algebra and Group Theory (MATH40003)
 for first year mathematics undergraduates at Imperial College London.
 
-This is a (Lean Game Server project)[https://github.com/hhu-adam/GameSkeleton].
+This is a [Lean Game Server project](https://github.com/hhu-adam/GameSkeleton).
 Many thanks to them for making this possible!
 "
 

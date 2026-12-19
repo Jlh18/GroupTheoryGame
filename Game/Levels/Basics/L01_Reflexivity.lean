@@ -3,17 +3,15 @@ import Game.Metadata
 World "Basics"
 Level 1
 
-Title "Definition of a group"
+Title "Reflexivity"
 
 Introduction "
-In this game we will learn how to write proofs about groups
-using the proof assistant Lean.
-To get started,
-let's do the most simple kind of proof -
-proving that an element `x` of a set `G` is equal to itself.
+In this level we will learn how to write the most simple kind of proof -
+that an element `x` of a set `G` is equal to itself.
 
 Try typing `rfl` (short for reflexivity of equality)
-where it says 'Enter a tactic', and then hit 'Execute'.
+where it says 'Enter a tactic', and then hit 'Execute'
+(or Enter on your keyboard).
 "
 
 variable (G : Type)

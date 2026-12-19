@@ -1,7 +1,4 @@
 import GameApi
 
-/-- An equality -/
+/-- The proposition `a = b` states that `a` is equal to `b`. -/
 DefinitionDoc Eq as "equality" in "==" insert "="
-
-/-- Addition -/
-DefinitionDoc Add as "+" insert "+"

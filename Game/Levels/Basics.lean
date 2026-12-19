@@ -1,6 +1,9 @@
 import Game.Levels.Basics.L01_Reflexivity
-import Game.Levels.Basics.L02_Associativity
--- import Game.Levels.Basics.L03_
+import Game.Levels.Basics.L02_Multiplication
+import Game.Levels.Basics.L03_Identity
+import Game.Levels.Basics.L04_IdentityUnique
+import Game.Levels.Basics.L05_IdentityUnique
+import Game.Levels.Basics.L06_Inverse
 
 World "Basics"
 Title "Basics of group theory"
