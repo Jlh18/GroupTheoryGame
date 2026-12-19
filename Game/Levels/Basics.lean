@@ -6,7 +6,7 @@ import Game.Levels.Basics.L05_IdentityUnique
 import Game.Levels.Basics.L06_Inverse
 
 World "Basics"
-Title "Basics of group theory"
+Title "Basics"
 Image "images/sample-bg.png"
 
 -- Conclusion ""

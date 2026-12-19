@@ -1,4 +1,4 @@
-import Game.GroupTheory.Defs
+import Game.Group.Defs
 
 World "Basics"
 Level 2

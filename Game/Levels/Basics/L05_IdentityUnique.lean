@@ -8,7 +8,7 @@ Level 5
 Title "Uniqueness of the identity"
 
 Introduction "
-Try the other (similar) proof!
+This level is similar to the previous.
 
 If you are wondering why the theorem is named that way:
 we are following Mathlib's naming conventions.
@@ -27,12 +27,11 @@ TheoremDoc Group.eq_one_of_mul_right as "eq_one_of_mul_right"
 Statement eq_one_of_mul_right (G : Type) [hGroup : Group G] (e : G)
     (he : ∀ a : G, a * e = a) :
     e = one := by
-  Hint (hidden := true) "Try first proving that `one * e = one`."
-  Hint (hidden := true) "Try `h1 := he one`."
-  have h1 := he one
-  rw [← h1]
-  Hint (hidden := true) "Try `rw [mul_one]`."
-  rw [one_mul]
+  Hint (hidden := true) "Try first proving that `e = one * e`."
+  have h : e = one * e
+  · rw [one_mul]
+  rw [h]
+  rw [he]
 
 Conclusion "Level completed!"
 

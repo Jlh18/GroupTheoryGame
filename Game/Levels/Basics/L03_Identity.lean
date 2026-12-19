@@ -1,4 +1,4 @@
-import Game.GroupTheory.Defs
+import Game.Group.Defs
 
 World "Basics"
 Level 3
@@ -8,7 +8,7 @@ Title "Identity"
 Introduction "
 A group `G` also contains an identity element,
 which we denote as `one`.
-In Lean's type theory syntax,
+In Lean's syntax,
 `one : G` says '`one` is a term of the type `G`'.
 For now, we can think of 'types' as sets and 'terms' as their elements.
 

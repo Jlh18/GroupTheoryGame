@@ -1,4 +1,4 @@
-import Game.GroupTheory.Defs
+import Game.Group.Defs
 
 namespace Group
 
@@ -21,22 +21,13 @@ We would like to write a chain of equalities.
 ```
   e = e * one = one
 ```
-Let us first work on the second equality.
-Try typing `have h1 := he one`.
-You should see that `h1 : e * one = one` has now appeared in the list of assumptions.
-The `have` tactic allows us to give a name `h1` to a proof we provide.
-Here the proof we provide is `he one`,
-which is `he` (the proof of a `∀` statement)
-applied to the special case where `a` is the element `one`.
-
-Now we can replace `one` with `e * one`.
-Just using `rw [h1]` will not work,
-since Lean will get stuck looking for `e * one` in the goal,
-which is still `e = one`.
-
-Instead, we can use the rewrite tactic backwards.
-Try typing `rw [← h1]`.
-To input the backwards arrow `←`, type 'backslash l'.
+Let us first work on the first equality.
+The `have` tactic can help us create an intermediate goal.
+Try typing `have h : e = e * one`.
+You should now have two goals.
+One is to prove `e = e * one` from the original assumptions,
+and the other is to prove the original goal with the additional assumption
+`h : e = e * one`.
 "
 
 /--
@@ -47,12 +38,16 @@ TheoremDoc Group.eq_one_of_mul_left as "eq_one_of_mul_left"
 Statement eq_one_of_mul_left (G : Type) [hGroup : Group G] (e : G)
     (he : ∀ a : G, e * a = a) :
     e = one := by
-  have h1 := he one
-  rw [← h1]
-  Hint (hidden := true) "Try `rw [mul_one]`."
-  rw [mul_one]
+  have h : e = e * one
+  · Hint (hidden := true) "Try `rw [mul_one]`."
+    rw [mul_one]
+  Hint (hidden := true) "Try `rw [h]`."
+  rw [h]
+  Hint (hidden := true) "Try `rw [he]`."
+  rw [he]
 
-Conclusion "Level completed! We have proven a new theorem that we can use later."
+Conclusion "Level completed! We have proven a new theorem that we can use later.
+You can find it in the inventory on the right hand side."
 
 NewDefinition Group.one
 NewTheorem Group.eq_one_of_mul_left

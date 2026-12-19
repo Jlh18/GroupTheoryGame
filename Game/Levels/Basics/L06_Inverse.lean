@@ -27,6 +27,18 @@ uniquely by either of these conditions:
 if `i` is a term in `G` such that
 `i * a = one` then `i = a⁻¹`.
 
+We can try to follow the following chain of equalities.
+```
+  i = i * one       = i * (a * a⁻¹)
+    = (i * a) * a⁻¹ = one * a⁻¹
+    = a⁻¹
+```
+
+There are many ways to complete the proof.
+One way is to create the following intermediate goal.
+```
+  have h : i = (i * a) * a⁻¹
+```
 To write `⁻¹` type 'backslash minus 1'.
 "
 
@@ -36,20 +48,13 @@ TheoremDoc Group.eq_inv_of_mul_eq_one_left as "eq_inv_of_mul_eq_one_left"
 Statement eq_inv_of_mul_eq_one_left (G : Type) [hGroup : Group G]
     (i : G) (a : G) (hi : i * a = one) :
     i = a⁻¹ := by
-  Hint (hidden := true) "
-  ```
-    i = i * one = i * (a * a⁻¹) = (i * a) * a⁻¹ = one * a⁻¹ = a⁻¹
-  ```
-  "
-  Hint (hidden := true) "Try `have h1 := one_mul (a⁻¹)`."
-  have h1 := one_mul (a⁻¹)
-  Hint (hidden := true) "Try replacing `a⁻¹` in the goal with `one * a⁻¹`."
-  rw [← h1]
-  Hint (hidden := true) "Try replacing `one` in the goal with `i * a`."
-  rw [← hi]
-  rw [mul_assoc]
-  rw [mul_inv]
-  rw [mul_one]
+  have h : i = (i * a) * a⁻¹
+  · rw [mul_assoc]
+    rw [mul_inv]
+    rw [mul_one]
+  rw [h]
+  rw [hi]
+  rw [one_mul]
 
 Conclusion "Level completed!"
 
